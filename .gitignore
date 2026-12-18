@@ -1,0 +1,9 @@
+# Private source documents: never publish
+*.md
+*.docx
+*.pdf
+
+# Local tooling and scratch output
+.claude/
+figures/**/shots/
+node_modules/
