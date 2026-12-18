@@ -7,3 +7,6 @@
 .claude/
 figures/**/shots/
 node_modules/
+
+# The phone-free copy of the CV that the site offers for download
+!assets/Ziv_Lehrmann_CV.pdf
